@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Noto Sans SC", system-ui, sans-serif;
+  }
+  body {
+    @apply bg-neutral-50 text-neutral-800;
+  }
+}
+
+@layer components {
+  .pcb-card {
+    @apply bg-white rounded-xl border border-neutral-200 shadow-sm;
+  }
+  .pcb-btn {
+    @apply inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-1;
+  }
+  .pcb-btn-primary {
+    @apply pcb-btn bg-primary-700 text-white hover:bg-primary-800 focus:ring-primary-500;
+  }
+  .pcb-btn-secondary {
+    @apply pcb-btn bg-neutral-100 text-neutral-700 hover:bg-neutral-200 border border-neutral-200 focus:ring-neutral-400;
+  }
+  .pcb-btn-success {
+    @apply pcb-btn bg-success-600 text-white hover:bg-success-700 focus:ring-success-500;
+  }
+  .pcb-btn-danger {
+    @apply pcb-btn bg-danger-600 text-white hover:bg-danger-700 focus:ring-danger-500;
+  }
+  .pcb-btn-ghost {
+    @apply pcb-btn text-neutral-600 hover:bg-neutral-100 focus:ring-neutral-300;
+  }
+  .pcb-input {
+    @apply w-full px-3 py-2 rounded-lg border border-neutral-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-all;
+  }
+  .pcb-label {
+    @apply block text-sm font-medium text-neutral-700 mb-1.5;
+  }
+  .pcb-badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-md text-xs font-medium;
+  }
+  .pcb-table {
+    @apply w-full text-sm;
+  }
+  .pcb-table thead th {
+    @apply px-4 py-3 text-left font-semibold text-neutral-600 bg-neutral-50 border-b border-neutral-200;
+  }
+  .pcb-table tbody td {
+    @apply px-4 py-3 border-b border-neutral-100 text-neutral-700;
+  }
+  .pcb-table tbody tr:hover {
+    @apply bg-neutral-50;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+  }
+}
